@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#140503">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="robots" content="noindex">
+<title>Sude ❤ Enes</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0b0302;
+    font-family: Consolas, "SF Mono", "Roboto Mono", Menlo, monospace;
+    -webkit-user-select: none; user-select: none; }
+  canvas { position: fixed; inset: 0; width: 100%; height: 100%; touch-action: none; }
+  #counter { position: fixed; left: 0; right: 0; transform: translateY(-50%);
+    display: flex; justify-content: center; align-items: baseline; white-space: nowrap;
+    pointer-events: none; font-weight: bold; color: #ffeccd;
+    text-shadow: 0 0 .25em #000, 0 0 .5em #000, 0 0 .35em rgba(255,138,60,.8); }
+  #counter small { font-size: .46em; color: #ecb080; margin-left: .3em; }
+  #counter i { font-style: normal; color: #d68c60; margin: 0 .25em; }
+  #hint { position: fixed; left: 0; right: 0; top: calc(env(safe-area-inset-top) + 14px);
+    text-align: center; color: #ecb080; font-size: 13px; pointer-events: none;
+    transition: opacity 1.2s; text-shadow: 0 0 6px #000; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hint">yaklaşmak için iki parmakla aç · çift dokun</div>
+<div id="counter"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
